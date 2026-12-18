@@ -1,0 +1,28 @@
+LU_DESC,map_group
+RESIDENTIAL,Residential
+PARK,Parks / recreation
+RESIDENTIAL WITH COMMERCIAL AT 1ST STOREY,Residential mixed use
+ROAD,Transport / utilities
+RESIDENTIAL / INSTITUTION,Residential mixed use
+CIVIC & COMMUNITY INSTITUTION,Civic / community
+COMMERCIAL,Commercial / business
+COMMERCIAL & RESIDENTIAL,Residential mixed use
+BUSINESS 1,Commercial / business
+WATERBODY,Other planned use
+RESERVE SITE,Other planned use
+EDUCATIONAL INSTITUTION,Education
+COMMERCIAL / INSTITUTION,Commercial / business
+PLACE OF WORSHIP,Civic / community
+BUSINESS 2,Commercial / business
+HEALTH & MEDICAL CARE,Civic / community
+SPORTS & RECREATION,Parks / recreation
+UTILITY,Transport / utilities
+OPEN SPACE,Parks / recreation
+TRANSPORT FACILITIES,Transport / utilities
+BUSINESS 1 - WHITE,Commercial / business
+HOTEL,Other planned use
+WHITE,Other planned use
+BEACH AREA,Parks / recreation
+BUSINESS PARK,Commercial / business
+MASS RAPID TRANSIT,Other planned use
+SPECIAL USE,Other planned use

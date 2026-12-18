@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Control comparability table</title>
+<style>
+:root { --text:#233D46; --muted:#5A6B70; --rule:#C9D2D5; --ctrl:#B59A6A; --treat:#287F8C; --bg:#ffffff; }
+body { background:var(--bg); color:var(--text); font-family: "Helvetica Neue", Arial, sans-serif; margin:24px 16px; }
+table { border-collapse:collapse; font-size:13px; max-width:720px; width:100%; }
+caption { text-align:left; font-size:13px; margin-bottom:8px; line-height:1.4; }
+th, td { padding:4px 8px; }
+thead th { border-top:1.5px solid var(--text); border-bottom:1px solid var(--text); font-weight:600; text-align:right; vertical-align:bottom; }
+thead th:first-child, tbody th { text-align:left; font-weight:normal; }
+td { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+tbody th { white-space:nowrap; }
+tr.tel4 th { border-left:3px solid var(--treat); }
+tr.ctrl th { border-left:3px solid var(--ctrl); }
+tr.first-ctrl th, tr.first-ctrl td { border-top:1px solid var(--rule); }
+tr.mean th, tr.mean td { border-top:1px solid var(--text); border-bottom:1.5px solid var(--text); font-weight:600; }
+.sub { color:var(--muted); font-size:11px; }
+.note { font-size:11px; color:var(--muted); max-width:720px; line-height:1.45; margin-top:8px; }
+</style></head><body>
+<table>
+<caption><b>Table X.</b> Planned land use (% of the full 800 m circle) and bus stops within 800 m: seven TEL4 stations and the two comparison areas.</caption>
+<thead><tr><th>Area</th><th>Residential</th><th>Commercial / business</th><th>Parks / recreation</th><th>Transport / utilities</th><th>Other<sup>a</sup></th><th>Bus stops<sup>b</sup></th></tr></thead>
+<tbody>
+<tr class="tel4"><th scope="row">TE23 Tanjong Rhu</th><td>24</td><td>2</td><td>25</td><td>21</td><td>28</td><td>13</td></tr>
+<tr class="tel4"><th scope="row">TE24 Katong Park</th><td>40</td><td>0</td><td>15</td><td>19</td><td>25</td><td>14</td></tr>
+<tr class="tel4"><th scope="row">TE25 Tanjong Katong</th><td>47</td><td>0</td><td>16</td><td>18</td><td>19 <span class="sub">(sea 14)</span></td><td>17</td></tr>
+<tr class="tel4"><th scope="row">TE26 Marine Parade</th><td>40</td><td>6</td><td>15</td><td>22</td><td>17 <span class="sub">(sea 9)</span></td><td>26</td></tr>
+<tr class="tel4"><th scope="row">TE27 Marine Terrace</th><td>50</td><td>0</td><td>12</td><td>20</td><td>18 <span class="sub">(sea 5)</span></td><td>33</td></tr>
+<tr class="tel4"><th scope="row">TE28 Siglap</th><td>42</td><td>2</td><td>17</td><td>21</td><td>18 <span class="sub">(sea 8)</span></td><td>24</td></tr>
+<tr class="tel4"><th scope="row">TE29 Bayshore</th><td>44</td><td>0</td><td>20</td><td>18</td><td>18 <span class="sub">(sea 13)</span></td><td>12</td></tr>
+<tr class="ctrl first-ctrl"><th scope="row">C1 Serangoon Gardens</th><td>62</td><td>1</td><td>4</td><td>22</td><td>10</td><td>27</td></tr>
+<tr class="ctrl"><th scope="row">C2 West Coast / Clementi West</th><td>36</td><td>11</td><td>18</td><td>20</td><td>14</td><td>32</td></tr>
+<tr class="mean"><th scope="row">Seven-station mean</th><td>41</td><td>2</td><td>17</td><td>20</td><td>20 <span class="sub">(sea 7)</span></td><td>19.9</td></tr>
+</tbody></table>
+<p class="note"><sup>a</sup> Residential mixed use, education, civic / community, water body, reserve / other, and area with no zoning polygon; sea (no zoning polygon outside MP2019 subzone land) shown in brackets. Display groups as in Figure 1. Shares may not sum to 100 because of rounding.<br>
+<sup>b</sup> Stops in the LTA DataMall BusStops snapshot of 26 Nov 2023 within 800 m straight-line distance of the area centre; adjacent TEL4 circles overlap, so stops can be counted for more than one station.<br>
+Centres: TEL4 = centroid of the URA MP2025 station outline; Serangoon Gardens = bus stop 66271 (Serangoon Gdn Circus); West Coast / Clementi West = bus stop 17041 (Blk 726 Clementi West Mkt). EPSG:3414.
+Land use is URA Master Plan 2025 (gazetted Dec 2025), which postdates the June 2024 opening; contextual comparison only.</p>
+</body></html>

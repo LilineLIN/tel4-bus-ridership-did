@@ -1,0 +1,35 @@
+[
+  {
+    "dataset_id": "d_a8c3546b26712e35021f3a681d0353ae",
+    "title": "URA Master Plan 2025 Land Use Layer",
+    "role": "Planned land-use context; postdates TEL4 opening",
+    "public_source_url": "https://data.gov.sg/datasets/d_a8c3546b26712e35021f3a681d0353ae/view",
+    "local_file": "data/raw/MasterPlan2025LandUseLayer.geojson",
+    "downloaded_at_sgt": "2026-10-27T16:54:11.837080+08:00",
+    "bytes": 189611398,
+    "sha256": "69477dedbb67fc557dcb2f8da55486d32cb9938cde8a386c2d5e281e9c02d13c",
+    "licence": "Singapore Open Data Licence; attribute URA and data.gov.sg"
+  },
+  {
+    "dataset_id": "d_2c06c9fe8ae724b5d33efa1f203e2c38",
+    "title": "URA Master Plan 2025 Rail Station Layer",
+    "role": "Indicative station outlines; filter to LTA-confirmed TEL4 stations",
+    "public_source_url": "https://data.gov.sg/datasets/d_2c06c9fe8ae724b5d33efa1f203e2c38/view",
+    "local_file": "data/raw/MasterPlan2025RailStationLayer.geojson",
+    "downloaded_at_sgt": "2026-10-27T16:54:12.460747+08:00",
+    "bytes": 1012774,
+    "sha256": "a7630d6403cf2329c87e8959a5550dcf1b3e0ca0e758bb4460d3f1b52f9ad31a",
+    "licence": "Singapore Open Data Licence; attribute URA and data.gov.sg"
+  },
+  {
+    "dataset_id": "d_8594ae9ff96d0c708bc2af633048edfb",
+    "title": "URA Master Plan 2019 Subzone Boundary (No Sea)",
+    "role": "Geographic orientation only; not the treatment boundary",
+    "public_source_url": "https://data.gov.sg/datasets/d_8594ae9ff96d0c708bc2af633048edfb/view",
+    "local_file": "data/raw/MasterPlan2019SubzoneBoundary.geojson",
+    "downloaded_at_sgt": "2026-10-27T16:54:12.906995+08:00",
+    "bytes": 3180569,
+    "sha256": "77e30aa02b1784b649d9b6f23e3b2ebb825af787de554f3a3fb76bbee3013c42",
+    "licence": "Singapore Open Data Licence; attribute URA and data.gov.sg"
+  }
+]

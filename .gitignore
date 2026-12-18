@@ -1,0 +1,11 @@
+# Raw and large data are not committed (size limits and data terms). See README.
+data/raw/
+data/derived/*
+!data/derived/mrt_code_station_crosswalk.csv
+!data/derived/landuse_display_groups.csv
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+.DS_Store
